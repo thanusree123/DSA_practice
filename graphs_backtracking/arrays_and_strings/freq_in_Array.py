@@ -10,4 +10,3 @@ for num in arr:
     else:
         freq[num]=1
 print(freq)
-5
